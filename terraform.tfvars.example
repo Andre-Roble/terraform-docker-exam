@@ -1,0 +1,38 @@
+gitea_base_url = "http://localhost:3000"
+gitea_token = "<INSERT_YOUR_TOKEN>"
+gitea_username = "<INSERT_YOUR_USERNAME>"
+
+repository_name = "terraform-docker-exam"
+repository_branch = "main"
+
+is_private = true
+auto_init = true
+
+enable_push = true
+require_signed_commits = true
+required_approvals = 0
+
+nginx_image = "nginx:1.27.4"
+curl_image = "curlimages/curl:8.17.0"
+
+docker_network_name = "exam-network"
+docker_volume_name = "exam-web-data"
+docker_container_name = "exam-web-server"
+
+health_checker_container_name = "exam-health-checker"
+
+docker_port = 80
+nginx_host_port = 8080
+
+nginx_container_path = "/var/cache/nginx"
+
+healthcheck_interval = "10s"
+healthcheck_timeout = "5s"
+healthcheck_retries = 3
+health_check_interval_seconds = 30
+
+container_labels = {
+  project     = "devops-exam"
+  environment = "development"
+  managed-by  = "terraform"
+}

@@ -1,0 +1,70 @@
+# macOS
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Terraform
+
+.terraform/
+
+*.tfstate
+*.tfstate.*
+
+crash.log
+crash.*.log
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+terraform.tfvars
+terraform.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+*.tfplan
+*.plan
+
+.terraform.lock.hcl
+
+# Environment Variables
+
+.env
+.env.*
+!.env.example
+
+# Docker
+
+docker-compose.override.yml
+
+# VS Code
+
+.vscode/
+
+# JetBrains
+
+.idea/
+
+# Logs
+
+*.log
+
+# Temporary Files
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# AWS
+
+.aws/
+
+# Gitea
+
+custom/conf/app.ini
