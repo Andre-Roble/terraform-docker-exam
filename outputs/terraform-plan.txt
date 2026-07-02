@@ -1,0 +1,13 @@
+module.docker_app.docker_volume.exam_web_data: Refreshing state... [id=exam-web-data]
+module.docker_app.docker_image.curl: Refreshing state... [id=sha256:935d9100e9ba842cdb060de42472c7ca90cfe9a7c96e4dacb55e79e560b3ff40curlimages/curl:8.17.0]
+module.docker_app.docker_network.exam_network: Refreshing state... [id=0ea564af327ac408ae72a24aa7e66ba92223430e9350da77faa8b2342a7186b4]
+module.docker_app.docker_image.nginx: Refreshing state... [id=sha256:09369da6b10306312cd908661320086bf87fbae1b6b0c49a1f50ba531fef2eabnginx:1.27.4]
+gitea_repository.terraform_docker_exam: Refreshing state... [id=1]
+gitea_repository_branch_protection.main_protection: Refreshing state... [id=main]
+module.docker_app.docker_container.exam_web_server: Refreshing state... [id=963407fc34ae5c17a7c47887df7cac3b4b2ec7b7eaf185185b4ad81618291f03]
+module.docker_app.docker_container.exam_health_checker: Refreshing state... [id=3245e4127674c2ae93a64a89e598b8e2846441af9fa225fa08f174be66e9d4df]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

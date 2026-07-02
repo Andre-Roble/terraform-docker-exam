@@ -1,0 +1,59 @@
+[
+    {
+        "Name": "exam-network",
+        "Id": "0ea564af327ac408ae72a24aa7e66ba92223430e9350da77faa8b2342a7186b4",
+        "Created": "2026-07-02T14:22:14.018720092Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.19.0.0/16",
+                    "Gateway": "172.19.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {},
+        "Containers": {
+            "3245e4127674c2ae93a64a89e598b8e2846441af9fa225fa08f174be66e9d4df": {
+                "Name": "exam-health-checker",
+                "EndpointID": "183b8ae828f4f8e4f0c0f9b2539abcc3765148b2982b24c1bcc0fd7ad442575f",
+                "MacAddress": "7e:cc:7d:ef:12:a4",
+                "IPv4Address": "172.19.0.3/16",
+                "IPv6Address": ""
+            },
+            "963407fc34ae5c17a7c47887df7cac3b4b2ec7b7eaf185185b4ad81618291f03": {
+                "Name": "exam-web-server",
+                "EndpointID": "b8465056cb3a48e2a2f2ad6da14dc9369e1854592cefcc7a3562b512ebce1b67",
+                "MacAddress": "02:12:53:bc:2e:93",
+                "IPv4Address": "172.19.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.19.0.0/16": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 65531
+                    }
+                }
+            }
+        }
+    }
+]
